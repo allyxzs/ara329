@@ -1,0 +1,6 @@
+nim-out/
+nimcache/
+__pycache__/
+*.pyc
+build/
+tests/test_ara329
