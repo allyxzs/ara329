@@ -1,0 +1,14 @@
+#!/bin/sh
+# ARA 329 — executa o binário compilado (compila primeiro, se necessário).
+# Uso: bin/ara329 [args...]
+set -e
+cd "$(dirname "$0")/.."
+NIM="${NIM:-$HOME/nim-2.2.4/bin/nim}"
+if [ ! -x nim-out/ara329 ]; then
+    if [ ! -x "$NIM" ]; then
+        echo "erro: nim não encontrado em $NIM (defina a variável NIM)" >&2
+        exit 1
+    fi
+    make build
+fi
+exec ./nim-out/ara329 "$@"
