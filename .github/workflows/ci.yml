@@ -12,8 +12,8 @@ jobs:
       - name: Instala Nim 2.2.4
         run: |
           curl -sL -o /tmp/nim.tar.xz https://nim-lang.org/download/nim-2.2.4-linux_x64.tar.xz
-          tar --no-same-owner -xJf /tmp/nim.tar.xz -C /tmp
-          echo "/tmp/nim-2.2.4/bin" >> "$GITHUB_PATH"
+          tar --no-same-owner -xJf /tmp/nim.tar.xz -C "$HOME"
+          echo "$HOME/nim-2.2.4/bin" >> "$GITHUB_PATH"
       - name: Build
         run: make build
       - name: Testes
