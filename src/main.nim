@@ -1,4 +1,5 @@
 ## main.nim — CLI do ARA 329.
+## Linguagem principal: Nim.
 ##
 ## Uso:
 ##   ara329                  demo
